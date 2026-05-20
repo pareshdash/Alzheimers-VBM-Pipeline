@@ -1,0 +1,17 @@
+# --- Data Protection ---
+# Ignore the entire data directory to prevent redistribution of sensitive/large datasets.
+data/
+
+
+# --- Python & System Garbage ---
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+venv/
+ENV/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
